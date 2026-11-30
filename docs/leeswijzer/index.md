@@ -1,6 +1,6 @@
 # Leeswijzer
 
-Elke koppelvlakspecificatie van een register bestaat uit dezelfde componenten. Een GGraphQL-schema, GraphQL-queryspecificaties, usecases voor raadpleging, de autorisatiematrix, beschrijvingen van de toegangscontrole en functionele beschrijvingen van de notificaties.
+Elke koppelvlakspecificatie van een register bestaat uit dezelfde componenten. Een GraphQL-schema, GraphQL-queryspecificaties, usecases voor raadpleging, de autorisatiematrix, beschrijvingen van de toegangscontrole en functionele beschrijvingen van de notificaties.
 
 ## Raadplegen
 De dienst **Raadplegen** wordt aangeboden door de bronhouders aan (toekomstige) afnemer zodat de afnemers instaat worden gesteld relevante informatie in te zien.
