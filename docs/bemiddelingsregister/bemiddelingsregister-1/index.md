@@ -12,7 +12,7 @@
 | :------------------------- | :------------------------------------------ | :----------------------------------------------------------- |
 | Raadpleeg use-cases        | [Documentatie](./raadplegen/index.md)       | Zorgkantoor / Zorgaanbieder                                  |
 | Toegangscontrole use-cases | [Documentatie](./toegangscontrole/index.md) | Toegangscontrole                                             |
-| Notificaties               | [Documentatie](./notificaties/index.md)     | CIZ (verzender) <br/>Zorgkantoor / Zorgaanbieder (ontvanger) |
+| Notificaties               | [Documentatie](./notificaties/index.md)     | Zorgkantoor (verzender) <br/>Zorgkantoor / Zorgaanbieder (ontvanger) |
 | Autorisatiematrix          | [Documentatie](./autorisatiematrix.md)      | Toegangscontrole                                             |
 
 ### Specificatie

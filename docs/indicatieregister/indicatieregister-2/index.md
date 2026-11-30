@@ -1,8 +1,9 @@
 # Indicatieregister 2 - [![IDR2](https://img.shields.io/badge/IDR-2-6aa549?style=flat-square)]()
 
-!!! info "Status: In productie" 
+!!! info "Status: Lopend" 
+    Documentatie bij de koppelvlakspecificatie van het **Indicatieregister Release 2**. 
 
-Documentatie bij de koppelvlakspecificatie van het **Indicatieregister 2**
+    Voor de algemene toelichting op hoe de documentatie is opgebouwd, ga naar de [**LEESWIJZER Koppelvlakspecificaties**](../../leeswijzer/index.md).
 
 ## Beschikbare documentatie en specificaties
 
@@ -21,6 +22,4 @@ Documentatie bij de koppelvlakspecificatie van het **Indicatieregister 2**
 | GraphQL-query template      | [Naar GraphQL-query](https://github.com/iStandaarden/iWlz-indicatie/tree/Indicatieregister-2/gql-query) | Zorgkantoor / Zorgaanbieder       |
 
 ### Overige
-| Component                   | GraphQL          | Voor wie         |
-| :-------------------------- | :------------ | :--------------- |
-| Informatiemodel | [Naar Informatiemodel iWlz indicatieregister 2](https://informatiemodel.istandaarden.nl/informatiemodel/iwlz/netwerk/indicatieregister-2/) | CIZ (Bronhouder) |
+  - Informatiemodel iWlz Indicatieregister 2: [naar informatiemodel](https://informatiemodel.istandaarden.nl/informatiemodel/iwlz/netwerk/indicatieregister-2/) 
