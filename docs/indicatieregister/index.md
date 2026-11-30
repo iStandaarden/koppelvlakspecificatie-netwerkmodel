@@ -5,10 +5,11 @@
 Het Indicatieregister is in beheer bij het CIZ en is onderdeel van het Netwerkmodel iWlz. Het bevat de gegevens van door het CIZ afgegeven indicatiebesluiten in het kader van zorg binnen de Wlz. Nadat een cliënt heeft aangegeven zorg nodig te hebben, bepaalt het CIZ op welke zorg de cliënt recht heeft. Dit wordt vastgelegd in het indicatiebesluit.
 
 Deze documentatie is specifiek voor het Indicatieregister en bevat een beschrijving van de:
-- de **notificaties**
-- de **autorisatiematrix**
-- de **raadpleeg** beschrijvingen
-- de beschrijvingen voor de **toegangscontrole** 
+
+  - de **notificaties**
+  - de **autorisatiematrix**
+  - de **raadpleeg** beschrijvingen
+  - de beschrijvingen voor de **toegangscontrole** 
 
 Voor de algemene toelichting op hoe de documentatie is opgebouwd, ga naar de [**LEESWIJZER Koppelvlakspecificaties**](../leeswijzer/index.md).
 

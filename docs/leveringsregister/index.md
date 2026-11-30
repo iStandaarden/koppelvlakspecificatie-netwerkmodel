@@ -5,10 +5,11 @@
 Het Leveringsregister is in beheer bij de (zorg)aanbieder en is onderdeel van het Netwerkmodel iWlz. Het Leveringsregister bevat gegevens over de levering van zorg en ondersteuning. Wanneer een cliënt recht heeft op zorg uit de Wlz en de aanbieder een bemiddelingspecificatie heeft ontvangen van het zorgkantoor, start de aanbieder het proces om zorg te leveren. Het resultaat hiervan registreert de aanbieder in het Leveringsregister.
 
 De documentatie is specifiek voor het Leveringsregisteren bevat een beschrijving van de:
-- de **notificaties**
-- de **autorisatiematrix**
-- de **raadpleeg** beschrijvingen
-- de beschrijvingen voor de **toegangscontrole** 
+
+  - de **notificaties**
+  - de **autorisatiematrix**
+  - de **raadpleeg** beschrijvingen
+  - de beschrijvingen voor de **toegangscontrole** 
 
 Voor de algemene toelichting op hoe de documentatie is opgebouwd, ga naar de [**LEESWIJZER Koppelvlakspecificaties**](../leeswijzer/index.md).
 

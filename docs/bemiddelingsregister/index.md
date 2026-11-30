@@ -5,10 +5,11 @@
 Het Bemiddelingsregister is in beheer bij het zorgkantoor en is onderdeel van het Netwerkmodel iWlz. Het Bemiddelingsregister bevat gegevens over de toegewezen Wlz-zorg. Wanneer een cliënt recht heeft op zorg uit de Wlz, bemiddelt het zorgkantoor de cliënt en wijst het zorg of ondersteuning toe aan een aanbieder. Het resultaat hiervan registreert het zorgkantoor in het Bemiddelingsregister.
 
 Deze documentatie is specifiek voor het Bemiddelingsregister en bevat een beschrijving van de:
-- de **notificaties**
-- de **autorisatiematrix**
-- de **raadpleeg** beschrijvingen
-- de beschrijvingen voor de **toegangscontrole** 
+
+  - de **notificaties**
+  - de **autorisatiematrix**
+  - de **raadpleeg** beschrijvingen
+  - de beschrijvingen voor de **toegangscontrole** 
 
 Voor de algemene toelichting op hoe de documentatie is opgebouwd, ga naar de [**LEESWIJZER Koppelvlakspecificaties**](../leeswijzer/index.md).
 
